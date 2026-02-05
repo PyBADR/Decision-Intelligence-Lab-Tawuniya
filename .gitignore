@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+ENV/
+
+# Environment
+.env
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.csv
+*.xlsx
+!data/sample_*.csv
+
+# Models
+*.pkl
+*.joblib
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

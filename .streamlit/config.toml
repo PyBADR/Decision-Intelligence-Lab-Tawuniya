@@ -1,0 +1,29 @@
+# Streamlit Configuration for Decision Intelligence Lab (Tawuniya)
+# Tawuniya Insurance Corporate Theme
+
+[server]
+port = 8501
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+maxUploadSize = 200
+
+[theme]
+# Tawuniya Corporate Colors
+primaryColor = "#1B4B8C"           # Tawuniya Blue
+backgroundColor = "#F8F9FA"        # Light background
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#2C3E50"              # Dark text
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[runner]
+magicEnabled = true
+fastReruns = true
+
+[client]
+showErrorDetails = true
+toolbarMode = "auto"
