@@ -6,9 +6,18 @@ __pycache__/
 venv/
 ENV/
 
-# Environment
+# Environment - NEVER COMMIT
 .env
+*.env
 .streamlit/secrets.toml
+credentials/
+secrets/
+*.key
+*.pem
+
+# Logs
+logs/
+*.log
 
 # IDE
 .vscode/
