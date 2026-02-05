@@ -250,3 +250,42 @@ REPORT_TEMPLATES: List[str] = [
     "SAMA Compliance Report",
     "Customer Segmentation Report"
 ]
+
+# =============================================================================
+# TAWUNIYA SETTINGS CLASS (Main Export)
+# =============================================================================
+
+class TawuniyaSettings:
+    """Main settings class for Tawuniya Decision Intelligence Lab"""
+    
+    # Saudi Regions
+    SAUDI_REGIONS: List[str] = [
+        "Riyadh", "Makkah", "Eastern Province", "Asir", "Jazan", 
+        "Medina", "Al-Qassim", "Tabuk", "Hail", "Najran",
+        "Al-Jouf", "Northern Borders", "Al Bahah"
+    ]
+    
+    # Policy Types
+    POLICY_TYPES: List[str] = ["Health", "Motor", "Property", "Travel"]
+    
+    # Risk Categories
+    RISK_CATEGORIES: Dict[str, str] = {
+        "High": "#DC3545",
+        "Medium": "#FF6B35",
+        "Low": "#00A651"
+    }
+    
+    # User Roles
+    USER_ROLES: List[str] = ["admin", "executive", "analyst", "underwriter", "viewer"]
+    
+    # Branding
+    PRIMARY_COLOR: str = "#1B4B8C"
+    SECONDARY_COLOR: str = "#00A651"
+    ACCENT_COLOR: str = "#FF6B35"
+    
+    # KPI Thresholds
+    KPI_THRESHOLDS: Dict[str, Dict[str, float]] = {
+        "solvency_ratio": {"min": 100, "target": 150, "excellent": 200},
+        "loss_ratio": {"excellent": 60, "target": 70, "max": 85},
+        "claims_ratio": {"excellent": 25, "target": 35, "max": 50}
+    }

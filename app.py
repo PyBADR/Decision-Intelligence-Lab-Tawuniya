@@ -23,7 +23,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from config.tawuniya_settings import TawuniyaSettings
-from config.chart_themes import ChartThemes
+# from config.chart_themes import ChartThemes  # Not used in main app
 
 # =============================================================================
 # PAGE CONFIGURATION
